@@ -1,0 +1,28 @@
+[
+  {
+    "contoh": true,
+    "nama": "Contoh nama tanaman",
+    "kategori": "Tanaman hias",
+    "harga": null,
+    "stok": null,
+    "foto": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&fm=webp&w=900&q=80",
+    "alt": "Ilustrasi tanaman hias berdaun hijau",
+    "ukuran": "Tambahkan ukuran tanaman",
+    "cahaya": "Tambahkan kebutuhan cahaya",
+    "air": "Tambahkan kebutuhan air",
+    "perawatan": "Tambahkan catatan perawatan"
+  },
+  {
+    "contoh": true,
+    "nama": "Contoh tanaman lainnya",
+    "kategori": "Tanaman hias",
+    "harga": null,
+    "stok": null,
+    "foto": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&fm=webp&w=900&q=80",
+    "alt": "Ilustrasi tanaman hias dalam pot",
+    "ukuran": "Tambahkan ukuran tanaman",
+    "cahaya": "Tambahkan kebutuhan cahaya",
+    "air": "Tambahkan kebutuhan air",
+    "perawatan": "Tambahkan catatan perawatan"
+  }
+]
