@@ -1,18 +1,58 @@
 [
   {
-    "contoh": true,
     "kategori": "Taman",
-    "nama": "Contoh proyek taman",
-    "deskripsi": "Ganti data contoh ini dengan proyek taman Lokasari yang sebenarnya.",
-    "foto": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&fm=webp&w=1000&q=80",
-    "alt": "Ilustrasi taman hijau"
+    "nama": "Universitas Diponegoro",
+    "deskripsi": "Dokumentasi pekerjaan landscape pada company profile Lokasari.",
+    "foto": "images/undip-landscape.jpg",
+    "alt": "Area taman dan tanaman di lingkungan Hotel UNDIP"
   },
   {
-    "contoh": true,
     "kategori": "Dekorasi",
-    "nama": "Contoh dekorasi tanaman",
-    "deskripsi": "Ganti data contoh ini dengan dokumentasi dekorasi Lokasari yang sebenarnya.",
-    "foto": "https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&fm=webp&w=1000&q=80",
-    "alt": "Ilustrasi tanaman hijau dalam pot"
+    "nama": "Poltekkes Kemenkes Semarang",
+    "deskripsi": "Dokumentasi dekorasi tanaman pada company profile Lokasari.",
+    "foto": "images/poltekkes-semarang.jpg",
+    "alt": "Dekorasi tanaman untuk acara di Poltekkes Semarang"
+  },
+  {
+    "kategori": "Taman",
+    "nama": "Politeknik PU Semarang",
+    "deskripsi": "Dokumentasi pekerjaan taman pada company profile Lokasari.",
+    "foto": "images/politeknik-pu-semarang.jpg",
+    "alt": "Pengiriman tanaman untuk pekerjaan taman Politeknik PU Semarang"
+  },
+  {
+    "kategori": "Taman",
+    "nama": "SMK Kartini Semarang",
+    "deskripsi": "Dokumentasi pekerjaan taman pada company profile Lokasari.",
+    "foto": "images/smk-kartini-semarang.jpg",
+    "alt": "Taman di lingkungan SMK Kartini Semarang"
+  },
+  {
+    "kategori": "Taman",
+    "nama": "Graha Estetika",
+    "deskripsi": "Dokumentasi pekerjaan taman pada company profile Lokasari.",
+    "foto": "images/graha-estetika.jpg",
+    "alt": "Tata taman di area Graha Estetika"
+  },
+  {
+    "kategori": "Taman",
+    "nama": "RS Hermina Banyumanik",
+    "deskripsi": "Dokumentasi pekerjaan taman pada company profile Lokasari.",
+    "foto": "images/rs-hermina-banyumanik.jpg",
+    "alt": "Area taman di RS Hermina Banyumanik"
+  },
+  {
+    "kategori": "Dekorasi",
+    "nama": "Hotel Serrata Banyumanik",
+    "deskripsi": "Dokumentasi dekorasi pada company profile Lokasari.",
+    "foto": "images/hotel-serrata-banyumanik.jpg",
+    "alt": "Dekorasi bunga di Hotel Serrata Banyumanik"
+  },
+  {
+    "kategori": "Taman",
+    "nama": "Perum Mega Mention",
+    "deskripsi": "Dokumentasi pekerjaan taman pada company profile Lokasari.",
+    "foto": "images/perum-mega-mention.jpg",
+    "alt": "Taman hunian di Perum Mega Mention"
   }
 ]

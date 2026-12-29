@@ -11,8 +11,9 @@ Company-Profile/
 ├── styles.css       # Tampilan responsif
 ├── script.js        # Navigasi, formulir WhatsApp, dan portofolio
 ├── catalog.js       # Pencarian, filter, dan kartu tanaman
-├── projects.json    # Data portofolio proyek
-└── tanaman.json     # Data etalase tanaman
+├── projects.json    # Portofolio dari company profile Lokasari
+├── tanaman.json     # Data etalase tanaman
+└── images/          # Foto dari company profile PDF dan foto katalog
 ```
 
 ## Menjalankan situs
@@ -25,13 +26,17 @@ py -m http.server 8000
 
 Buka `http://localhost:8000` di browser.
 
-## Mengganti data contoh
+## Sinkronisasi dengan company profile
 
-Isi di `projects.json` dan `tanaman.json` saat ini **hanya data contoh**, bukan produk atau proyek aktual Lokasari. Setiap entri contoh ditandai `"contoh": true` dan ditampilkan dengan label **CONTOH DATA**. Ganti entri tersebut dengan data dan foto yang benar; hapus atau set `"contoh": false` agar label contoh hilang. Jika belum memiliki data nyata, array JSON dapat dibiarkan kosong (`[]`).
+`projects.json` berisi delapan nama portofolio yang tercantum di PDF: Universitas Diponegoro, Poltekkes Kemenkes Semarang, Politeknik PU Semarang, SMK Kartini Semarang, Graha Estetika, RS Hermina Banyumanik, Hotel Serrata Banyumanik, dan Perum Mega Mention. Proyek taman diurutkan sebelum dekorasi. Foto portofolio dan foto pembibitan di `images/` diekstrak dari PDF.
+
+Profil dan teks layanan mengikuti informasi PDF: pengalaman lebih dari 13 tahun, lahan pembibitan dan budidaya mandiri 12.800 m², kualitas tanaman, serta layanan pembuatan taman, jual beli tanaman, rental berkala, dekorasi, dan perawatan. Nama proyek dan foto digunakan sesuai portfolio dalam PDF.
+
+PDF tidak mencantumkan jenis tanaman satu per satu, ukuran, harga, atau stok. Karena itu isi di `tanaman.json` tetap **data contoh**, ditandai `"contoh": true` dan ditampilkan dengan label **CONTOH DATA**. Jangan tampilkan sebagai data jual aktual sebelum diganti dan dikonfirmasi. Harga `null` dan stok `null` berarti belum diketahui; situs meminta pengunjung mengonfirmasinya melalui WhatsApp.
 
 ### Menambah proyek
 
-Tambahkan objek ke dalam array `projects.json`. Contoh bentuk data (ganti semua nilai dengan data proyek sebenarnya):
+Tambahkan objek ke dalam array `projects.json`. Contoh bentuk data untuk proyek baru:
 
 ```json
 {
@@ -44,7 +49,7 @@ Tambahkan objek ke dalam array `projects.json`. Contoh bentuk data (ganti semua 
 }
 ```
 
-Proyek dengan `"kategori": "Taman"` otomatis ditampilkan lebih dahulu. Simpan foto lokal di folder `images/` atau gunakan URL gambar yang Anda miliki.
+Proyek dengan `"kategori": "Taman"` otomatis ditampilkan lebih dahulu. Simpan foto lokal di folder `images/` atau gunakan URL gambar yang Anda miliki. Ganti judul, deskripsi, alt, dan foto dengan dokumentasi yang sudah dikonfirmasi. Ubah `"contoh"` menjadi `false` atau hapus properti itu untuk proyek aktual.
 
 ### Menambah tanaman
 
@@ -70,6 +75,6 @@ Semua foto harus memiliki `alt` yang menggambarkan isinya. Gunakan foto WebP yan
 
 ## Foto dan konsultasi WhatsApp
 
-Foto pada rancangan ini merupakan ilustrasi dari Unsplash karena foto dan PDF yang disebutkan belum tersedia di folder proyek. Ganti dengan foto usaha yang benar saat tersedia.
+Foto portfolio dan pembibitan berasal dari company profile PDF. File JPG digunakan langsung dari foto yang tertanam pada PDF; ganti dengan foto sumber beresolusi lebih tinggi bila tersedia.
 
 Form konsultasi menyertakan nama, ukuran lahan, dan lokasi pada pesan WhatsApp. Di perangkat yang mendukung Web Share API, pengunjung dapat memilih WhatsApp untuk membagikan pesan beserta foto; browser tetap meminta konfirmasi pengunjung. Jika fitur berbagi file tidak didukung, chat WhatsApp dibuka dengan teks konsultasi dan foto perlu dilampirkan manual. Tautan `wa.me` tidak dapat mengirim file secara otomatis.
